@@ -5,20 +5,20 @@ const welcome = document.getElementById("welcome");
 
 const responses = [
   {
-    keywords: ["ecosistema", "got", "agua", "micro"],
-    text: "Un ecosistema invisible puede incluir comunidades microscópicas que viven en una gota de agua. Aunque no podemos verlas a simple vista, interactúan mediante procesos como el intercambio de nutrientes, el ciclo del carbono y la respiración."
+    keywords: ["mars", "marte", "planeta", "viaje"],
+    text: "Marte es el destino de Carlos. La misión busca demostrar que la humanidad puede colonizar otro planeta y no depender únicamente de la Tierra."
   },
   {
-    keywords: ["observar", "observación", "experimento"],
-    text: "Observar científicamente significa registrar fenómenos de manera cuidadosa y verificable. Primero se define qué se quiere estudiar, luego se toman datos consistentes y finalmente se comparan con una explicación o hipótesis."
+    keywords: ["john", "reynolds", "amigo"],
+    text: "John Reynolds es el amigo de Carlos: un físico e ingeniero brillante y analítico que ayuda a diseñar los sistemas de propulsión de la nave INFINITY."
   },
   {
-    keywords: ["pregunta", "hipótesis", "investigación"],
-    text: "Una buena pregunta científica debe ser clara, concreta y comprobable. Por ejemplo: «¿Cómo cambia el crecimiento de una planta según la cantidad de luz?» Una hipótesis propone una posible respuesta que puede evaluarse mediante un experimento."
+    keywords: ["agi", "inteligencia", "artificial"],
+    text: "La AGI ayuda a Carlos a analizar alternativas y resolver problemas de ingeniería con mucha mayor rapidez. Sus investigaciones permiten ahorrar aproximadamente dos años de trabajo."
   },
   {
-    keywords: ["planeta", "energía", "luz", "materia", "universo"],
-    text: "La materia, la energía y la luz están relacionadas con las leyes que describen cómo cambia el universo. La luz puede verse como radiación electromagnética y también como una corriente de partículas llamadas fotones."
+    keywords: ["fusión", "nuclear", "reactor", "propulsión"],
+    text: "La INFINITY II GEN usa fusión nuclear. Su reactor combina deuterio y helio-3 y emplea helio calentado por fusión como propelente, con control magnético del plasma y protección para la tripulación."
   }
 ];
 

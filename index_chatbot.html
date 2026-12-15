@@ -9,12 +9,14 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --night: #091426;
-      --gold: #d8b45a;
-      --cyan: #72d7d0;
-      --ink: #172238;
-      --muted: #747d8d;
-      --line: #e4e7eb;
+      --night: #07162F;
+      --gold: #F5C34A;
+      --cyan: #35B8F4;
+      --mars: #F06A32;
+      --ivory: #F8FBFF;
+      --ink: #07162F;
+      --muted: #5B718A;
+      --line: rgba(53, 184, 244, 0.30);
     }
 
     * { box-sizing: border-box; }
@@ -23,7 +25,7 @@
       margin: 0;
       min-height: 520px;
       color: var(--ink);
-      background: #f9fafb;
+      background: var(--ivory);
       font-family: "DM Sans", sans-serif;
     }
 
@@ -41,7 +43,7 @@
       justify-content: space-between;
       padding: 0 22px;
       border-bottom: 1px solid var(--line);
-      background: white;
+      background: #fffefa;
     }
 
     .chat-title {
@@ -137,7 +139,7 @@
       padding: 10px 12px;
       border: 1px solid var(--line);
       border-radius: 10px;
-      background: white;
+      background: #fffefa;
       color: var(--ink);
       font-size: 12px;
       font-weight: 700;
@@ -145,16 +147,11 @@
     }
 
     .suggestion:hover {
-      border-color: #bfcfd1;
-      background: #fbfdfd;
+      border-color: var(--cyan);
+      background: rgba(114, 215, 208, 0.08);
     }
 
-    .suggestion span {
-      display: block;
-      margin-bottom: 5px;
-      color: #9a7a31;
-      font-size: 16px;
-    }
+    .suggestion span { color: var(--mars); }
 
     .message-row {
       display: flex;
@@ -182,7 +179,7 @@
     .assistant .message {
       border: 1px solid var(--line);
       border-bottom-left-radius: 4px;
-      background: white;
+      background: #fffefa;
     }
 
     .typing {
@@ -210,7 +207,7 @@
 
     .composer-wrap {
       padding: 8px 16px 10px;
-      background: white;
+      background: #fffefa;
     }
 
     .composer {
@@ -219,15 +216,15 @@
       align-items: end;
       min-height: 52px;
       padding: 7px;
-      border: 1px solid #dfe3e7;
+      border: 1px solid rgba(229, 165, 28, 0.32);
       border-radius: 12px;
-      background: white;
-      box-shadow: 0 5px 18px rgba(7, 17, 31, 0.06);
+      background: #fffefa;
+      box-shadow: 0 5px 18px rgba(8, 43, 79, 0.08);
     }
 
     .composer:focus-within {
-      border-color: #a9c7c5;
-      box-shadow: 0 5px 18px rgba(114, 215, 208, 0.12);
+      border-color: var(--cyan);
+      box-shadow: 0 5px 18px rgba(114, 215, 208, 0.16);
     }
 
     textarea {
@@ -291,14 +288,14 @@
         <h2>¿Qué quieres descubrir?</h2>
         <p>Haz preguntas sobre el cuento, conceptos científicos o ideas que te hayan llamado la atención.</p>
         <div class="suggestions">
-          <button class="suggestion" type="button" data-prompt="Explica qué es un ecosistema invisible">
-            <span>◎</span>Explorar el ecosistema
+          <button class="suggestion" type="button" data-prompt="¿Cómo planeó Carlos viajar a Marte?">
+            <span>◎</span>La misión a Marte
           </button>
-          <button class="suggestion" type="button" data-prompt="Explícame qué significa observar científicamente">
-            <span>◉</span>Entender la observación
+          <button class="suggestion" type="button" data-prompt="¿Cómo funciona la propulsión de la INFINITY II GEN?">
+            <span>◉</span>La fusión nuclear
           </button>
-          <button class="suggestion" type="button" data-prompt="¿Cómo comienza una pregunta científica?">
-            <span>✦</span>Formular una pregunta
+          <button class="suggestion" type="button" data-prompt="¿Qué ocurrió con John después del accidente?">
+            <span>✦</span>La cápsula de emergencia
           </button>
         </div>
       </div>
